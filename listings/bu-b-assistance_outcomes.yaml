@@ -1,0 +1,7 @@
+id: assistance_outcomes
+bu: BU-B
+version: 1.4.0
+source:
+  repository: dpm-e2e-bu-b-data-products
+  path: products/assistance_outcomes/odps.yaml
+  commit: 354d8d950d0574c7c5fe79fcd1fb8eecacb93fd0
